@@ -8,6 +8,8 @@ export default defineConfig(({ mode }) => {
       server: {
         port: 5173,  // Changed from 3000 to 5173 (default Vite port)
         host: '0.0.0.0',
+         // Allow Render host
+        allowedHosts: ['aims-arena.onrender.com'],
         proxy: {
           '/api': {
             target: 'http://localhost:3000',
