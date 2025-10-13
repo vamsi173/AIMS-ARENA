@@ -1,0 +1,290 @@
+import { Department, TimeSlot, Sport, SportEvent, BadgeType, CollegeAchievement } from './types';
+
+export const DEPARTMENTS: Department[] = [
+  Department.MCA,
+  Department.MBA,
+  Department.BCA,
+  Department.BBA,
+  Department.BCom,
+  Department.MCom
+];
+
+export const TIME_SLOTS: TimeSlot[] = [
+  "09:00 AM - 10:00 AM",
+  "10:00 AM - 11:00 AM",
+  "11:00 AM - 12:00 PM",
+  "12:00 PM - 01:00 PM",
+  "01:00 PM - 02:00 PM",
+  "02:00 PM - 03:00 PM",
+  "03:00 PM - 04:00 PM",
+  "04:00 PM - 05:00 PM",
+];
+
+export const DEFAULT_SPORTS: Sport[] = [
+  {
+    id: 'cricket',
+    name: 'Cricket',
+    imageUrl: 'https://tse3.mm.bing.net/th/id/OIP.zKjKp5uFvyUl-6R6LJCNlwHaEK?pid=Api&P=0&h=180',
+    venue: 'Main Ground',
+  },
+  {
+    id: 'football',
+    name: 'Football',
+    imageUrl: 'https://images.unsplash.com/photo-1553778263-73a83bab9b0c?q=80&w=800&auto=format&fit=crop',
+    videoUrl: 'https://cdn.pixabay.com/video/2024/05/29/213010_large.mp4',
+    venue: 'Football Field',
+  },
+  {
+    id: 'badminton',
+    name: 'Badminton',
+    imageUrl: 'http://sportlines.com.ph/cdn/shop/collections/boy-playing-badminton-isolated-white-wall.jpg?v=1679105956',
+    videoUrl: 'https://cdn.pixabay.com/video/2021/11/11/92331-645701235_large.mp4',
+    venue: 'Indoor Hall 1',
+  },
+  {
+    id: 'basketball',
+    name: 'Basketball',
+    imageUrl: 'https://tse1.mm.bing.net/th/id/OIP.A0JsU0BqlbI0BbZaNqj7RAHaEK?pid=Api&P=0&h=180',
+    venue: 'Indoor Court',
+  },
+  {
+    id: 'volleyball',
+    name: 'Volleyball',
+    imageUrl: 'https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0131%2Fr1124824_1296x729_16-9.jpg',
+    venue: 'Volleyball Court',
+  },
+  {
+    id: 'chess',
+    name: 'Chess',
+    imageUrl: 'https://wallpapercave.com/wp/wp9067458.jpg',
+    venue: 'Common Room',
+  },
+  {
+    id: 'gym',
+    name: 'GYM',
+    imageUrl: 'https://wallpapercave.com/wp/wp8777593.jpg',
+    venue: 'Fitness Center',
+  },
+  {
+    id: 'table-tennis',
+    name: 'Table Tennis',
+    imageUrl: 'https://cdn.wallpapersafari.com/2/29/ao7iH3.jpg',
+    venue: 'Indoor Hall 2',
+  },
+];
+
+export const DEFAULT_EVENTS: SportEvent[] = [
+  {
+    id: 'past-event-1',
+    name: 'Inter-Department Cricket Championship 2023',
+    date: '2023-11-15',
+    time: '09:00',
+    description: 'The annual cricket showdown! MCA vs MBA in the final clash. All students are invited to cheer for their departments.',
+    sport: 'Cricket',
+  },
+  {
+    id: 'upcoming-event-tt-2024',
+    name: 'Faculty Table Tennis Doubles Championship',
+    date: '2024-09-20',
+    time: '12:00',
+    description: 'Doubles matches with knockout format; very competitive atmosphere. Winner: MCA Department Team proof : " Nisha D ".',
+    sport: 'Table Tennis',
+  },
+  {
+    id: 'upcoming-event-1',
+    name: 'Annual Badminton Tournament 2024',
+    date: '2024-10-20',
+    time: '10:00',
+    description: 'Get your rackets ready for the most anticipated badminton tournament of the year. Singles and doubles categories available. Register with the sports committee.',
+    sport: 'Badminton',
+  },
+  {
+    id: 'upcoming-event-football-2025',
+    name: 'Football Match (Friendly)',
+    date: '2025-01-20',
+    time: '14:00',
+    description: 'Friendly inter-department football match to encourage sportsmanship and teamwork. Teams: MCA vs BBA. Winner: MCA Department " Haressh ".',
+    sport: 'Football',
+  },
+  {
+    id: 'upcoming-event-chess-2025',
+    name: 'Chess Competition',
+    date: '2025-02-05',
+    time: '10:00',
+    description: 'Brainstorming chess matches with knockout rounds leading to a grand finale. Venue: Library Hall. Winner: MCA Student – "Krishna vamsi".',
+    sport: 'Chess',
+  },
+  {
+    id: 'upcoming-event-volleyball-2025',
+    name: 'Inter-Department Volleyball Tournament',
+    date: '2025-03-10',
+    time: '09:00',
+    description: 'Exciting volleyball matches held among departments, encouraging teamwork and fitness. Departments: MCA, MBA, BBA, BCA. Winner: MCA Department " Srivani ".',
+    sport: 'Volleyball',
+  },
+];
+
+export const COLLEGE_ACHIEVEMENTS: CollegeAchievement[] = [
+    {
+        id: 'hackathon-dubai-2024',
+        year: 2024,
+        title: 'Winners at International Hackathon in Dubai',
+        description: 'A team of BCA students secured first place at the "Code for Future" international hackathon, competing against 50+ global teams.',
+        category: 'Academics',
+        level: 'International',
+    },
+    {
+        id: 'bball-2023',
+        year: 2023,
+        title: 'National Level Basketball Championship Winners',
+        description: 'AIMS men’s basketball team secured 1st place in the All-India University Tournament.',
+        category: 'Sports',
+        level: 'National',
+    },
+    {
+        id: 'int-conf-2023',
+        year: 2023,
+        title: 'International Conference Presentation in Singapore',
+        description: 'An MCA student presented a paper on "AI in Sustainable Agriculture" at an IEEE International Conference.',
+        category: 'Research',
+        level: 'International',
+    },
+    {
+        id: 'uni-fest-2023',
+        year: 2023,
+        title: 'Overall Champions at University Fest',
+        description: 'AIMS was declared the overall champion at "Elysian 2023", the inter-university cultural festival hosted by Christ University.',
+        category: 'Cultural',
+        level: 'University',
+    },
+    {
+        id: 'mgmt-award-2022',
+        year: 2022,
+        title: 'Best Management College Award',
+        description: 'Recognized by Karnataka Education Council for excellence in MBA and MCA programs.',
+        category: 'Academics',
+        level: 'National',
+    },
+    {
+        id: 'uni-volley-2022',
+        year: 2022,
+        title: 'University-Level Volleyball Champions',
+        description: 'The AIMS women\'s volleyball team won the Bangalore University inter-collegiate tournament, remaining undefeated.',
+        category: 'Sports',
+        level: 'University',
+    },
+    {
+        id: 'cultural-fest-2021',
+        year: 2021,
+        title: 'Cultural Fest Champions',
+        description: 'AIMS students won multiple prizes in dance, drama, and music at Youth Utsav.',
+        category: 'Cultural',
+        level: 'College',
+    },
+    {
+        id: 'placement-2020',
+        year: 2020,
+        title: '100% Placement Record in MCA',
+        description: 'Every MCA student was placed in reputed companies like Infosys, Wipro, and TCS.',
+        category: 'Academics',
+        level: 'College',
+    },
+    {
+        id: 'cricket-2019',
+        year: 2019,
+        title: 'State-Level Cricket Runners-Up',
+        description: 'The college cricket team reached the finals of the Karnataka State Inter-College Cup.',
+        category: 'Sports',
+        level: 'National',
+    },
+    {
+        id: 'research-2018',
+        year: 2018,
+        title: 'International Research Paper Publications',
+        description: 'AIMS faculty and students published 15+ papers in international journals on AI, Data Science, and Management.',
+        category: 'Research',
+        level: 'International',
+    },
+    {
+        id: 'nss-2017',
+        year: 2017,
+        title: 'Best NSS Unit Award',
+        description: 'Awarded for outstanding contribution to community service and social development.',
+        category: 'Social',
+        level: 'National',
+    },
+    // Additional College Level Achievements
+    {
+        id: 'debate-champ-2024',
+        year: 2024,
+        title: 'Inter-Department Debate Competition Winners',
+        description: 'The MCA department team won the annual inter-departmental debate competition, showcasing exceptional oratory skills.',
+        category: 'Cultural',
+        level: 'College',
+    },
+    {
+        id: 'innovation-fair-2023',
+        year: 2023,
+        title: 'Best Project Award at College Innovation Fair',
+        description: 'Students from BCA department won the first prize for their innovative project on "Smart Campus Solutions".',
+        category: 'Academics',
+        level: 'College',
+    },
+    {
+        id: 'yoga-champ-2023',
+        year: 2023,
+        title: 'College-Level Yoga Championship',
+        description: 'AIMS students secured top positions in multiple categories at the college-level yoga championship.',
+        category: 'Sports',
+        level: 'College',
+    },
+    {
+        id: 'blood-donation-2022',
+        year: 2022,
+        title: 'Highest Participation in Blood Donation Camp',
+        description: 'AIMS recorded the highest number of student volunteers in the annual blood donation camp organized by the college.',
+        category: 'Social',
+        level: 'College',
+    },
+    {
+        id: 'quiz-win-2022',
+        year: 2022,
+        title: 'General Knowledge Quiz Champions',
+        description: 'The combined team of MBA and MCom students won the college-level GK quiz competition.',
+        category: 'Academics',
+        level: 'College',
+    },
+    {
+        id: 'green-campus-2021',
+        year: 2021,
+        title: 'Green Campus Initiative Award',
+        description: 'AIMS was awarded for outstanding efforts in maintaining a clean and sustainable campus environment.',
+        category: 'Social',
+        level: 'College',
+    },
+    {
+        id: 'art-exhibition-2021',
+        year: 2021,
+        title: 'Best Art Exhibition',
+        description: 'The annual student art exhibition organized by BBA students received the Best Art Exhibition award.',
+        category: 'Cultural',
+        level: 'College',
+    },
+    {
+        id: 'science-fair-2020',
+        year: 2020,
+        title: 'College Science Fair Winners',
+        description: 'MCA students won multiple awards at the college science fair for their innovative projects.',
+        category: 'Academics',
+        level: 'College',
+    },
+];
+
+
+export const POINTS_PER_BOOKING = 10;
+
+export const BADGE_MILESTONES: { [key: number]: BadgeType } = {
+  5: BadgeType.Bronze,
+  10: BadgeType.Silver,
+  20: BadgeType.Gold,
+};
